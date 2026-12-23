@@ -1,0 +1,5 @@
+cd C:\Users\zm907\.gemini\antigravity\scratch\multi-disease-prediction-system
+.\.venv\Scripts\streamlit.exe run app.py
+
+cd C:\Users\zm907\.gemini\antigravity\scratch\multi-disease-prediction-system
+.\.venv\Scripts\streamlit.exe run app.py
